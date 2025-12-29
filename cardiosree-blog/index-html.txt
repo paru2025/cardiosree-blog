@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Cardiac health coaching blog by Sreeraj Pillai – practical, Kerala-friendly heart health tips in Trivandrum.">
+  <title>CardioSree Blog – Heart Health for Keralites</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="icon" href="/assets/cardiosree.png" type="image/png" />
+</head>
+<body>
+  <header>
+    <img src="/assets/cardiosree.png" alt="CardioSree Logo" class="logo">
+    <h1>CardioSree Blog</h1>
+    <p>Simple, sustainable heart health for Keralites – by Certified Cardiac Health Coach Sreeraj Pillai, Trivandrum</p>
+  </header>
+
+  <main>
+    <article>
+      <h2><a href="/posts/kerala-heart-diet.html">Heart-Healthy Kerala Meals (Without Giving Up Sadhya!)</a></h2>
+      <p>How to enjoy traditional Kerala food while lowering cholesterol and blood pressure – with real examples like avial, fish curry, and kanji.</p>
+      <time>Published: June 10, 2025</time>
+    </article>
+
+    <article>
+      <h2><a href="/posts/walking-after-angioplasty.html">Safe Walking Plan After Angioplasty – Trivandrum Parks Guide</a></h2>
+      <p>A week-by-week walking schedule for heart patients, with route suggestions from Vellayambalam to Kowdiar.</p>
+      <time>Published: June 3, 2025</time>
+    </article>
+
+    <article>
+      <h2><a href="/posts/stress-and-heart.html">Stress, Anxiety & Your Heart – Malayalam-Friendly Mindfulness Tips</a></h2>
+      <p>Why stress harms your heart – and 3 simple Malayalam-based breathing exercises for daily use.</p>
+      <time>Published: May 28, 2025</time>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2025 CardioSree | Cardiac Health Coaching in Trivandrum, Kerala</p>
+    <p>Need personalized guidance? <a href="https://cardiosree.vercel.app">Visit the CardioSree app</a></p>
+  </footer>
+</body>
+</html>
